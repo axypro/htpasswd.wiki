@@ -2,7 +2,7 @@
 
 Работа с файлом `htpasswd` (PHP)
 
-[Documentation in English](https://github.com/axypro/crontab/blob/master/README.md)
+[Documentation in English](https://github.com/axypro/htpasswd/blob/master/README.md)
 
 * Библиотека не требует внешних зависимостей (кроме других composer-пакетов).
 * Протестировано на PHP 5.4+, PHP 7, HHVM (Linux), PHP 5.5 (Windows).
