@@ -12,7 +12,7 @@
 ### Документация
 
 Библиотека предоставляет программное API для работы с файлами `htpasswd`.
-Консольная утилита доступна в отдельном пакете [axy/htpasswd-cli](https://github.com/axypro/htpasswd-cli)).
+Консольная утилита доступна в отдельном пакете [axy/htpasswd-cli](https://github.com/axypro/htpasswd-cli).
 
 ```php
 use axy\htpasswd\PasswordFile;
